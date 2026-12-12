@@ -4,7 +4,7 @@
 **Organization:** Nexlevr  
 **Internship Track:** Advanced  
 **Task:** 1 of 2  
-**Developer:** Chems Eddine Blada
+
 
 ---
 
